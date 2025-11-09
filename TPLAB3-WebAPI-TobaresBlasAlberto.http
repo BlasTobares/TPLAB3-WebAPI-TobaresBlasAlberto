@@ -1,0 +1,6 @@
+@TPLAB3_WebAPI_TobaresBlasAlberto_HostAddress = http://localhost:5099
+
+GET {{TPLAB3_WebAPI_TobaresBlasAlberto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
